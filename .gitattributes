@@ -1,0 +1,19 @@
+# Text files are LF in the repository and in every checkout, on any OS.
+# Shell scripts and Dockerfiles break in Linux containers when they carry CRLF.
+* text=auto eol=lf
+
+# cmd.exe needs CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Never convert these
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.ico  binary
+*.pdf  binary
+*.onnx binary
+*.pt   binary
+*.jar  binary
+*.keystore binary
+*.jks  binary
