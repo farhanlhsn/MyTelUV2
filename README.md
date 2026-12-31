@@ -284,3 +284,11 @@ Jika health check backend menunjukkan AI service `unreachable`, cek nilai:
 Untuk Android emulator, backend host machine biasanya `http://10.0.2.2:5050`.
 
 Jika InsightFace model belum ada, jalankan `npm run python:setup` atau lihat `backend/python-service/face_recognition/MODEL_INFO.md`.
+
+## License
+
+Copyright (C) 2025-2026 Muhammad Farhan Al Hasan dan kontributor MyTelUV2
+
+Kode di repositori ini berlisensi [GNU Affero General Public License v3.0](LICENSE) atau versi sesudahnya (`AGPL-3.0-or-later`). Versi ubahan yang disebarkan, atau yang dijalankan untuk dipakai orang lain lewat jaringan, wajib menyediakan kode sumbernya dengan lisensi yang sama.
+
+Pustaka dan model pihak ketiga tetap mengikuti lisensi masing-masing. Model InsightFace yang diunduh terpisah hanya boleh dipakai untuk riset non-komersial.
